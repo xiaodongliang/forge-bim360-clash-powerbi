@@ -20,7 +20,7 @@
     "lodash": "^4.17.15",
     "mkdir": "0.0.2",
     "moment": "2.19.3",
-    "multer": "^1.4.2",
+    "multer": "^2.5.0",
     "node-fetch": "^2.6.0",
     "octicons": "^8.0.0",
     "pako": "^1.0.10",
